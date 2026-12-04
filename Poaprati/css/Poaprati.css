@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #E8E8E9;
+  color: #1F2927;
+  line-height: 1.5;
+}
+
+header {
+  background-color: #71CFC4;
+  border-bottom: 3px solid #71CFC4;
+  padding: 14px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#logo {
+  background-color: #FFFFFF;
+  padding: 6px 12px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+}
+
+#logo img {
+  height: 80px;
+  width: auto;
+  display: block;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 14px;
+}
+ul{
+  list-style: none;
+}
+
+nav a {
+  background-color: #FFFFFF;
+  text-decoration: none;
+  color: #1F2927;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 3px;
+}
+
+nav a:hover {
+  background-color: #4D8D86;
+}
+
+main {
+  max-width: 960px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+#hero {
+  background-color: #71CFC4;
+  padding: 28px;
+  border-radius: 10px;
+}
+
+
+
+.caixasseparadas{
+
+  background-color: #FFFFFF;
+  border: 2px solid #4D8D86;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  width: 48%;
+  margin-right: 15px;
+  margin-top: 12px;
+  
+
+}
+
+
+.caixas {
+  background-color: #FFFFFF;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+section p {
+  margin-top: 8px;
+}
+
+strong {
+  color: #4D8D86;
+}
+
+
+
+.botao {
+  display: inline-block;
+  margin-top: 12px;
+  margin-right: 8px;
+  padding: 8px 14px;
+  background-color: #71CFC4;
+  color: #1F2927;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.botao:hover {
+  background-color: #4D8D86;
+}
+
+main img {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 14px auto;
+  border: 2px solid #4D8D86;
+}
+
+footer {
+  background-color: #4D8D86;
+  padding: 24px 6%;
+  margin-top: 36px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-top: 3px solid #71CFC4;
+}
